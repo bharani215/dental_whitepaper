@@ -1,0 +1,1254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>India Dental Market Report</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --red: #C0392B;
+    --orange: #C0392B;
+    --dark: #1a1a2e;
+    --text: #2c2c2c;
+    --light-bg: #f9f5f2;
+    --card-bg: #ffffff;
+    --border: #e8ddd8;
+    --accent-green: #27AE60;
+    --accent-amber: #E67E22;
+    --accent-orange: #C0392B;
+    --accent-red: #C0392B;
+  }
+
+  html { scroll-behavior: smooth; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Nunito', sans-serif;
+    color: var(--text);
+    background: #fdfdfd;
+    font-size: 15px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3 { letter-spacing: -0.02em; }
+  p { text-align: justify; }
+  
+  .section { 
+    position: relative;
+    padding: 25px 50px; 
+    overflow: hidden;
+  }
+  
+  /* Smooth scroll and transitions */
+  * { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+
+  .top-header {
+    background: #ffffff;
+    border-bottom: 5px solid var(--red);
+    padding: 15px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  }
+  .nav-links {
+    display: flex;
+    gap: 25px;
+  }
+  .nav-link {
+    text-decoration: none;
+    color: var(--dark);
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    padding: 5px 0;
+    border-bottom: 2px solid transparent;
+  }
+  .nav-link:hover {
+    color: var(--red);
+    border-bottom-color: var(--red);
+  }
+  .header-brand-wrap {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+  }
+  .header-logo {
+    height: 45px;
+    width: auto;
+  }
+  .header-v-divider {
+    width: 1px;
+    height: 35px;
+    background: #d1d1d1;
+  }
+  .header-branding-text {
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--red);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    /* background: linear-gradient, url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2o8xp-MCkJWe4qb3KrxGCFfoa48BcagIe8Q&s'); */
+    background-image: url('https://www.shutterstock.com/image-photo/dental-clinic-special-offer-banner-260nw-2322872709.jpg');
+    background-size: cover;
+    background-position: center;
+    color: var(--dark);
+    padding: 42px 50px 34px;
+    position: relative;
+    overflow: hidden;
+    min-height: 265px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    right: -60px; top: -60px;
+    width: 360px; height: 360px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.04);
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    right: 80px; top: 40px;
+    width: 200px; height: 200px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.06);
+  }
+  .hero-title {
+    font-size: 50px;
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    margin-bottom: 13px;
+    position: relative; z-index: 1;
+  }
+  .hero-title span { color: var(--red); }
+  .hero-subtitle {
+    font-size: 15px;
+    font-weight: 400;
+    color: #444;
+    max-width: 860px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    position: relative; z-index: 1;
+  }
+  .hero-stats {
+    display: flex;
+    gap: 44px;
+    position: relative; z-index: 1;
+  }
+  .hero-stat strong {
+    display: block;
+    font-size: 26px;
+    font-weight: 800;
+    color: var(--red);
+    line-height: 1;
+  }
+  .hero-stat span {
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: #666;
+    margin-top: 5px;
+  }
+
+  /* ── SECTIONS ── */
+  .section { padding: 25px 50px; }
+  .section:nth-child(even) { background: var(--light-bg); }
+
+  .section-label {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 5px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--red);
+    display: inline-block;
+  }
+  .section-title {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--dark);
+    margin-bottom: 12px;
+    margin-top: 5px;
+  }
+
+  /* ── 3-COL CARDS ── */
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 18px 16px;
+    border-top: 3px solid var(--border);
+  }
+  .card.accent-red { border-top-color: var(--red); }
+  .card.accent-orange { border-top-color: var(--orange); }
+  .card.accent-green { border-top-color: var(--accent-green); }
+  .card-icon { font-size: 22px; margin-bottom: 9px; display: block; }
+  .card h3 { font-size: 16px; font-weight: 800; color: var(--dark); margin-bottom: 8px; }
+  .card p { font-size: 14px; color: #555; line-height: 1.7; }
+
+  /* ── INSIGHT BOX ── */
+  .insight-box {
+    background: #fdf0ec;
+    border-left: 4px solid var(--red);
+    border-radius: 2px;
+    padding: 15px 20px;
+    margin-top: 6px;
+  }
+  .insight-box p { font-size: 14px; color: var(--text); line-height: 1.75; }
+  .insight-box strong { color: var(--red); }
+
+  /* ── REGULATORY CLASSES ── */
+  .reg-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+  .reg-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  }
+  .reg-card-img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+  }
+  .reg-card-body {
+    padding: 13px 13px 15px;
+    border-top: 3px solid transparent;
+  }
+  .reg-card.classA .reg-card-body { border-top-color: var(--accent-green); }
+  .reg-card.classB .reg-card-body { border-top-color: var(--accent-amber); }
+  .reg-card.classC .reg-card-body { border-top-color: var(--accent-orange); }
+  .reg-card.classD .reg-card-body { border-top-color: var(--accent-red); }
+
+  .class-label { font-size: 19px; font-weight: 800; margin-bottom: 3px; }
+  .reg-card.classA .class-label { color: var(--accent-green); }
+  .reg-card.classB .class-label { color: var(--accent-amber); }
+  .reg-card.classC .class-label { color: var(--accent-orange); }
+  .reg-card.classD .class-label { color: var(--accent-red); }
+
+  .class-sub { font-size: 12.5px; font-weight: 700; color: var(--dark); margin-bottom: 8px; line-height: 1.35; }
+  .reg-card-body p { font-size: 13px; color: #555; line-height: 1.65; }
+
+  /* ── REG INFO PILLS ── */
+  .reg-info-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .info-pill {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--orange);
+    border-radius: 2px;
+    padding: 13px 15px;
+  }
+  .info-pill h4 { font-size: 13px; font-weight: 800; color: var(--orange); text-transform: uppercase; margin-bottom: 6px; }
+  .info-pill p { font-size: 13.5px; color: #555; line-height: 1.7; }
+
+  /* ── MARKET 4-COL ── */
+  .market-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .market-card { background: #fff; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
+  .market-img-placeholder {
+    width: 100%;
+    height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 34px;
+  }
+  .m-img-1 { background: linear-gradient(135deg, #1a1a2e, #2d3a50); }
+  .m-img-2 { background: linear-gradient(135deg, var(--red), #c0392b); }
+  .m-img-3 { background: linear-gradient(135deg, #2c3e50, #34495e); }
+  .m-img-4 { background: linear-gradient(135deg, #27ae60, #1e8449); }
+  .market-body { padding: 13px 12px; }
+  .market-card h3 { font-size: 15px; font-weight: 800; color: var(--red); margin-bottom: 3px; }
+  .market-sub { font-size: 12px; font-weight: 700; color: var(--dark); margin-bottom: 8px; }
+  .market-card ul { padding-left: 15px; font-size: 13px; color: #555; line-height: 1.7; }
+  .market-card ul li { margin-bottom: 3px; text-align: justify; }
+  .market-card ul li strong { color: var(--dark); }
+
+  /* ── COMPETITIVE TABLE ── */
+  .comp-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    margin-bottom: 0;
+  }
+  .comp-table thead tr { background: var(--red); color: white; }
+  .comp-table thead th {
+    padding: 12px 15px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-align: left;
+  }
+  .comp-table tbody tr:nth-child(even) { background: #fdf9f7; }
+  .comp-table tbody td {
+    padding: 12px 15px;
+    font-size: 13.5px;
+    color: #444;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+    line-height: 1.65;
+    text-align: justify;
+  }
+  .comp-table tbody td:first-child { font-weight: 800; color: var(--dark); width: 140px; }
+  .comp-table tbody td ul { padding-left: 14px; margin: 0; }
+  .comp-table tbody td ul li { margin-bottom: 3px; text-align: justify; }
+
+  /* ── INFRA SECTION ── */
+  .infra-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
+  .infra-stat {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 20px 16px;
+    text-align: center;
+    border-bottom: 3px solid var(--red);
+  }
+  .big-num { font-size: 34px; font-weight: 800; color: var(--red); line-height: 1; margin-bottom: 7px; }
+  .infra-stat h4 { font-size: 12.5px; font-weight: 800; color: var(--dark); text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 7px; }
+  .infra-stat p { font-size: 13px; color: #666; line-height: 1.65; }
+
+  /* ── PRICING ── */
+  .pricing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .pricing-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 18px 16px;
+    border-left: 4px solid var(--orange);
+  }
+  .pricing-card h3 { font-size: 17px; font-weight: 800; color: var(--orange); margin-bottom: 8px; }
+  .pricing-card p { font-size: 14px; color: #555; line-height: 1.75; }
+  .tag {
+    display: inline-block;
+    background: #fdeee9;
+    color: var(--red);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 3px 8px;
+    border-radius: 2px;
+    margin-bottom: 8px;
+  }
+
+  /* ── FOOTER ── */
+  .footer {
+    background: var(--dark);
+    color: rgba(255,255,255,0.5);
+    text-align: center;
+    padding: 18px 50px;
+    font-size: 12.5px;
+    letter-spacing: 0.4px;
+  }
+  .footer strong { color: var(--orange); }
+
+  .divider { height: 1px; background: var(--border); margin: 0 50px; }
+  /* ── MARKET INFOGRAPHIC (ULTRA-PREMIUM VERSION) ── */
+  .market-section-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 80% 20%, rgba(192, 57, 43, 0.05) 0%, transparent 40%),
+                radial-gradient(circle at 10% 80%, rgba(39, 174, 96, 0.05) 0%, transparent 40%);
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  .market-info-wrapper {
+    display: grid;
+    grid-template-columns: 300px 420px 1fr;
+    gap: 40px;
+    align-items: center;
+    padding: 10px 0;
+    position: relative;
+    z-index: 1;
+  }
+
+  .info-text-left {
+    padding-right: 10px;
+    z-index: 5;
+  }
+
+  .info-tag-main {
+    font-size: 11px;
+    font-weight: 800;
+    color: #999;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    display: block;
+  }
+
+  .info-title-premium {
+    font-size: 44px;
+    font-weight: 900;
+    color: var(--dark);
+    line-height: 1;
+    margin-bottom: 15px;
+    background: linear-gradient(135deg, #1a1a2e 0%, #4a4a6e 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .info-subtitle-premium {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--red);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+  }
+
+  .quote-box {
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    border: 1px solid rgba(0,0,0,0.05);
+    font-style: italic;
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+    text-align: justify;
+  }
+
+  .info-graphic-container {
+    position: relative;
+    width: 100%;
+    height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .chart-wrapper {
+    position: relative;
+    width: 420px;
+    height: 420px;
+    flex-shrink: 0;
+    cursor: pointer;
+    overflow: visible;
+  }
+
+  .chart-wrapper .svg-visual {
+    position: absolute;
+    top: 0; left: 0;
+    width: 420px;
+    height: 420px;
+    overflow: visible;
+  }
+
+  .chart-wrapper .central-node {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 150px;
+    height: 150px;
+    background: #fff;
+    border-radius: 50%;
+    z-index: 20;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 15px 50px rgba(0,0,0,0.15);
+    border: 8px solid #fff;
+  }
+  .chart-wrapper:hover .central-node {
+    box-shadow: 0 20px 60px rgba(192,57,43,0.2);
+  }
+
+  .node-glow {
+    position: absolute;
+    inset: -20px;
+    background: radial-gradient(circle, rgba(192, 57, 43, 0.1), transparent 70%);
+    border-radius: 50%;
+    z-index: -1;
+    animation: pulseGlow 4s infinite alternate;
+  }
+
+  @keyframes pulseGlow {
+    from { transform: scale(1); opacity: 0.5; }
+    to { transform: scale(1.2); opacity: 0.8; }
+  }
+
+  .seg-path {
+    cursor: pointer;
+    transition: filter 0.3s ease;
+  }
+  .seg-path:hover {
+    filter: brightness(1.15) drop-shadow(0 8px 22px rgba(0,0,0,0.28));
+  }
+
+  .info-cards-right {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 5;
+  }
+
+  /* Card highlight on segment hover */
+  .premium-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease !important;
+  }
+  .premium-card.card-highlighted {
+    transform: translateX(8px) !important;
+    background: rgba(255,255,255,1) !important;
+  }
+  .premium-card.c1.card-highlighted { box-shadow: 0 12px 40px rgba(255,120,80,0.3) !important; border-left-color: #FF5E62 !important; }
+  .premium-card.c2.card-highlighted { box-shadow: 0 12px 40px rgba(192,57,43,0.28) !important; border-left-color: #C0392B !important; }
+  .premium-card.c3.card-highlighted { box-shadow: 0 12px 40px rgba(142,68,173,0.28) !important; border-left-color: #8E44AD !important; }
+  .premium-card.c4.card-highlighted { box-shadow: 0 12px 40px rgba(39,174,96,0.28) !important; border-left-color: #27AE60 !important; }
+
+  .premium-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 18px;
+    padding: 15px 18px;
+    display: flex;
+    gap: 12px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.04);
+    position: relative;
+    overflow: hidden;
+  }
+  .premium-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 5px; height: 100%;
+  }
+  .premium-card.c1::before { background: #FF9966; }
+  .premium-card.c2::before { background: #C0392B; }
+  .premium-card.c3::before { background: #8E44AD; }
+  .premium-card.c4::before { background: #27AE60; }
+
+  .card-num {
+    font-size: 20px;
+    font-weight: 900;
+    opacity: 0.08;
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    color: var(--dark);
+  }
+
+  .card-icon-box {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+    background: #f8f9fa;
+  }
+
+  .card-content h4 {
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--dark);
+    margin-bottom: 3px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .card-content p {
+    font-size: 12.5px;
+    color: #555;
+    line-height: 1.45;
+  }
+
+  /* Connector Curves */
+  .connector-curve {
+    fill: none;
+    stroke: #e0e0e0;
+    stroke-width: 1.5;
+    stroke-dasharray: 4 4;
+    transition: all 0.3s ease;
+  }
+  .seg-path:hover + .connector-curve {
+    stroke: var(--red);
+    stroke-width: 2.5;
+    stroke-dasharray: 0;
+  }
+
+  /* ── REVENUE TIMELINE SECTION ── */
+  .timeline-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+    margin-top: 20px;
+  }
+  .chart-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.06);
+    border: 1px solid #f0f0f0;
+  }
+  .chart-card h3 {
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--dark);
+    margin-bottom: 18px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .revenue-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.5px;
+  }
+  .revenue-table th {
+    background: var(--dark);
+    color: #fff;
+    padding: 10px 12px;
+    text-align: left;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    font-size: 11px;
+  }
+  .revenue-table td {
+    padding: 8px 12px;
+    border-bottom: 1px solid #f0f0f0;
+    color: #444;
+    line-height: 1.4;
+  }
+  .revenue-table tr:nth-child(even) td { background: #fafafa; }
+  .revenue-table tr:hover td { background: #fff5f3; }
+  .revenue-table .year-col { font-weight: 800; width: 48px; }
+  .revenue-table td.year-col { color: var(--red); }
+  .revenue-table .rev-col { font-weight: 700; width: 80px; }
+  .revenue-table td.rev-col { color: #333; }
+  .revenue-table .total-row td {
+    background: linear-gradient(90deg, #fff5f3, #fff) !important;
+    font-weight: 800;
+    color: var(--dark);
+    border-top: 2px solid var(--red);
+  }
+  .revenue-highlight-tag {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 800;
+    background: #fff0ee;
+    color: var(--red);
+    margin-bottom: 14px;
+  }
+  @media (max-width: 900px) {
+    .timeline-layout { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 1200px) {
+    .market-info-wrapper { grid-template-columns: 1fr; }
+    .info-graphic-container { height: 500px; }
+  }
+</style>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<!-- ══ TOP HEADER WITH MORULAA BRANDING ══════════════════════════ -->
+<header class="top-header">
+  <div class="header-brand-wrap">
+    <div class="header-v-divider"></div>
+    <img class="header-logo" src="https://portals.morulaa.com/wp-content/uploads/2021/09/Morulaa-Logo-1t.png" alt="Morulaa Logo">
+    <div class="header-v-divider"></div>
+    <div class="header-branding-text">MORULAA MARKET INTELLIGENCE &bull; WHITEPAPER 2026</div>
+  </div>
+  <nav class="nav-links">
+    <a href="#overview" class="nav-link">Overview</a>
+    <a href="#regulatory" class="nav-link">Regulatory</a>
+    <a href="#segments" class="nav-link">Segments</a>
+    <a href="#competitive" class="nav-link">Competitive</a>
+    <a href="#infrastructure" class="nav-link">Infrastructure</a>
+  </nav>
+</header>
+
+<!-- ══ HERO ══════════════════════════════════════════════════════ -->
+<div class="hero">
+  <div>
+    <h1 class="hero-title">India <span>Dental</span> Market Report</h1>
+    <p class="hero-subtitle">A comprehensive analysis of India's dental device and surgical landscape — from regulatory pathways and competitive dynamics to pricing strategy and frontier opportunities in restorative, implantology, and digital dentistry.</p>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-stat"><strong>$1.42B</strong><span>India Dental Market 2026</span></div>
+    <div class="hero-stat"><strong>~87%</strong><span>Self-Pay Procedures</span></div>
+    <div class="hero-stat"><strong>381,714</strong><span>Dental Surgeons</span></div>
+    <div class="hero-stat"><strong>$1.1B</strong><span>Oral Care &amp; Consumables</span></div>
+  </div>
+</div>
+
+<!-- ══ OVERVIEW ═══════════════════════════════════════════════════ -->
+<section class="section" id="overview">
+  <div class="section-label">Overview</div>
+  <h2 class="section-title">The Evolution of Dental Care</h2>
+  <div class="card-grid">
+    <div class="card accent-red">
+      <span class="card-icon">🦷</span>
+      <h3>Old Diseases</h3>
+      <p>Early dental care was limited to reactive treatments like herbal rinses, manual extractions, and beeswax fillings for "Old Diseases" like decay and abscesses — due to a lack of advanced imaging and high-speed drills.</p>
+    </div>
+    <div class="card accent-orange">
+      <span class="card-icon">🔬</span>
+      <h3>New Treatments</h3>
+      <p>Modern dental treatments now utilize AI-powered diagnostics, 3D-printed bio-active restorations, and regenerative therapies to proactively restore functional tissue and bone with high precision.</p>
+    </div>
+    <div class="card accent-green">
+      <span class="card-icon">🌐</span>
+      <h3>Frontier Markets</h3>
+      <p>The dental frontier is defined by robotic-assisted implantology, AI-driven diagnostics, and 3D-printed custom prosthetics — shifting the industry toward a digital-first era of hyper-personalized oral care.</p>
+    </div>
+  </div>
+  <div class="insight-box">
+    <p><strong>Morulaa Insight:</strong> India is a rare example of a country where the population is growing and living standards are simultaneously rising. The demand for advanced Dental care clearly exists — but the challenge lies in supply and regulation. Morulaa, with its deep regulatory pedigree and global network, serves as the bridge for international manufacturers, simplifying the complex path to a market that is hungry for innovation.</p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══ REGULATORY ═════════════════════════════════════════════════ -->
+<section class="section" id="regulatory">
+  <div class="section-label">Regulatory Pathway</div>
+  <h2 class="section-title">The Regulatory Process — CDSCO Classification</h2>
+  <p style="font-size:14px;color:#555;margin-bottom:16px;max-width:820px;">Under India's Medical Device Rules (2017), all Dental devices are grouped into four classes based on their risk level and body interaction. Understanding your classification is the critical first step to market entry. Note: BIS certification is becoming mandatory for oral hygiene appliances and electronic diagnostic equipment.</p>
+
+  <div class="reg-grid">
+    <!-- Class A -->
+    <div class="reg-card classA">
+      <img class="reg-card-img"
+        src="https://m.media-amazon.com/images/I/61nX201evGL._AC_UF350,350_QL50_.jpg"
+        alt="Non-invasive dental tools"
+        onerror="this.style.cssText='width:100%;height:160px;background:#e8f5e9;display:block'">
+      <div class="reg-card-body">
+        <div class="class-label">Class A</div>
+        <div class="class-sub">Low Risk — Non-Invasive Devices</div>
+        <p>Non-invasive tools like dental impression materials and manual toothbrushes. Simplest rules and quickest registration. Typically takes 1–3 months.</p>
+      </div>
+    </div>
+    <!-- Class B -->
+    <div class="reg-card classB">
+      <img class="reg-card-img"
+        src="https://www.dentalimplant.rs/wp-content/uploads/2022/06/metalokeramickeKrunice-500x261.jpeg"
+        alt="Dental crowns and bridges"
+        onerror="this.style.cssText='width:100%;height:160px;background:#fff8e1;display:block'">
+      <div class="reg-card-body">
+        <div class="class-label">Class B</div>
+        <div class="class-sub">Low-Moderate Risk — Short-Term Invasive</div>
+        <p>Specialized items like dental crowns and bridges. Requires state-level approval and quality audit (QMS). Registration: 4–6 months.</p>
+      </div>
+    </div>
+    <!-- Class C -->
+    <div class="reg-card classC">
+      <img class="reg-card-img"
+        src="https://cdn-anakk.nitrocdn.com/HfIQVJbncUUJFQxixWgqNYjnkPtmhMOk/assets/images/optimized/rev-34a3b9a/www.nofrillsdental.com/wp-content/uploads/2020/11/bone-graft-required-due-to-bone-loss.jpg"
+        alt="Dental implants"
+        onerror="this.style.cssText='width:100%;height:160px;background:#fff3e0;display:block'">
+      <div class="reg-card-body">
+        <div class="class-label">Class C</div>
+        <div class="class-sub">Moderate-High Risk — Long-Term Implants</div>
+        <p>Long-term items like dental implants and orthodontic brackets. Requires central CDSCO approval and clinical evidence. Registration: 6–9 months.</p>
+      </div>
+    </div>
+    <!-- Class D -->
+    <div class="reg-card classD">
+      <img class="reg-card-img"
+        src="https://www.acumed.net/wp-content/uploads/2022/06/CMF-DSP-AccuPlate-Hero.jpg"
+        alt="Active dental technologies"
+        onerror="this.style.cssText='width:100%;height:160px;background:#fbe9e7;display:block'">
+      <div class="reg-card-body">
+        <div class="class-label">Class D</div>
+        <div class="class-sub">High Risk — Active Technologies</div>
+        <p>Complex technologies like bio-resorbable bone grafts and surgical lasers. Strictest scrutiny, mandatory clinical investigation &amp; 3rd-party conformity assessment.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="reg-info-row">
+    <div class="info-pill">
+      <h4>⏱ Average Timelines</h4>
+      <p>Registration typically takes 1–3 months for Class A, 4–6 months for Class B, and 6–9 months for Class C/D. For complex active implants or new technologies without a predicate, timelines can extend to 12+ months if clinical trials are required.</p>
+    </div>
+    <div class="info-pill">
+      <h4>📋 BIS Requirements</h4>
+      <p>As of March 2026, BIS certification is mandatory for oral hygiene appliances (electric toothbrushes and water flossers) under IS 302 (Part 1): 2024. BIS is expanding QCOs to cover electronic dental workstations and diagnostic imaging units.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══ MARKET SEGMENTATION (ULTRA-PREMIUM) ══════════════════════ -->
+<section class="section" id="segments" style="background:#fdfdfd; overflow:hidden; position:relative;">
+  <div class="market-section-bg"></div>
+  <div class="section-label">Market</div>
+  <h2 class="section-title">Strategic Market Segmentation</h2>
+  
+  <div class="market-info-wrapper">
+    <!-- Left: Title & Quote -->
+    <div class="info-text-left">
+      <span class="info-tag-main">Insight Report 2026</span>
+      <h1 class="info-title-premium">Market<br>Segments</h1>
+      <div class="info-subtitle-premium">Growth Pathways</div>
+      
+      <div class="quote-box">
+        "The shift towards organized dentistry is not just a trend; it&rsquo;s a structural evolution of the Indian healthcare landscape."
+      </div>
+      
+      <!-- <div style="margin-top: 25px; display: flex; gap: 10px;">
+        <div style="padding: 5px 12px; background: #eee; border-radius: 20px; font-size: 11px; font-weight: 800;">CDSCO DATA</div>
+        <div style="padding: 5px 12px; background: #eee; border-radius: 20px; font-size: 11px; font-weight: 800;">NPPA COMPLIANT</div>
+      </div> -->
+    </div>
+
+    <!-- Center: Interactive Graphic -->
+    <div class="info-graphic-container">
+      <div class="chart-wrapper" id="donutChart">
+        <svg class="svg-visual" id="donutSvg" viewBox="0 0 420 420">
+          <defs>
+            <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#FF9966" /><stop offset="100%" style="stop-color:#FF5E62" />
+            </linearGradient>
+            <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#C0392B" /><stop offset="100%" style="stop-color:#8E44AD" />
+            </linearGradient>
+            <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#8E44AD" /><stop offset="100%" style="stop-color:#2980B9" />
+            </linearGradient>
+            <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#27AE60" /><stop offset="100%" style="stop-color:#1E8449" />
+            </linearGradient>
+          </defs>
+          <path id="dseg1" class="seg-path" fill="url(#g1)" />
+          <path id="dseg2" class="seg-path" fill="url(#g2)" />
+          <path id="dseg3" class="seg-path" fill="url(#g3)" />
+          <path id="dseg4" class="seg-path" fill="url(#g4)" />
+          <!-- Segment icons (animated by JS) -->
+          <g id="dicon1" style="pointer-events:none;">
+            <rect x="0" y="0" width="44" height="44" rx="10" fill="white" opacity="0.92" />
+            <rect x="0" y="0" width="44" height="44" rx="10" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1"/>
+            <text x="22" y="30" text-anchor="middle" font-size="22">&#x1F4C8;</text>
+          </g>
+          <g id="dicon2" style="pointer-events:none;">
+            <rect x="0" y="0" width="44" height="44" rx="10" fill="white" opacity="0.92" />
+            <text x="22" y="30" text-anchor="middle" font-size="22">&#x1F3D9;&#xFE0F;</text>
+          </g>
+          <g id="dicon3" style="pointer-events:none;">
+            <rect x="0" y="0" width="44" height="44" rx="10" fill="white" opacity="0.92" />
+            <text x="22" y="30" text-anchor="middle" font-size="22">&#x1F4B0;</text>
+          </g>
+          <g id="dicon4" style="pointer-events:none;">
+            <rect x="0" y="0" width="44" height="44" rx="10" fill="white" opacity="0.92" />
+            <text x="22" y="30" text-anchor="middle" font-size="22">&#x1F3DB;&#xFE0F;</text>
+          </g>
+        </svg>
+        <div class="central-node">
+          <div class="node-glow"></div>
+          <div style="font-size:36px;margin-bottom:4px;">&#x1F4CA;</div>
+          <div style="font-size:10px;font-weight:900;letter-spacing:1px;color:#333;">DENTAL<br>MARKET</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Glass Cards -->
+    <div class="info-cards-right">
+      <div class="premium-card c1" id="dcard1">
+        <div class="card-num">01</div>
+        <div class="card-icon-box">📈</div>
+        <div class="card-content">
+          <h4>Market Size</h4>
+          <p>Valued at <b>$1.42B USD</b> in 2026. Dominance in oral care ($1.1B) and rapid device growth.</p>
+        </div>
+      </div>
+      
+      <div class="premium-card c2" id="dcard2">
+        <div class="card-num">02</div>
+        <div class="card-icon-box">🏙️</div>
+        <div class="card-content">
+          <h4>Growth Migration</h4>
+          <p>Tier 2 &amp; 3 cities driving volume at <b>40-60% lower costs</b> via organized chains.</p>
+        </div>
+      </div>
+
+      <div class="premium-card c3" id="dcard3">
+        <div class="card-num">03</div>
+        <div class="card-icon-box">💰</div>
+        <div class="card-content">
+          <h4>Pricing Strategy</h4>
+          <p>85-90% out-of-pocket spend; shift towards <b>EMI-led financing</b> for high-value implants.</p>
+        </div>
+      </div>
+
+      <div class="premium-card c4" id="dcard4">
+        <div class="card-num">04</div>
+        <div class="card-icon-box">🏛️</div>
+        <div class="card-content">
+          <h4>Govt Schemes</h4>
+          <p>PM-JAY covering secondary surgeries; private sector remains key for <b>Premium Dental Tech</b>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<div class="divider"></div>
+
+<!-- ══ COMPETITIVE LANDSCAPE ═══════════════════════════════════ -->
+<section class="section" id="competitive">
+  <div class="section-label">Competitive</div>
+  <h2 class="section-title">Competitive Landscape &amp; Pricing Strategy</h2>
+  <table class="comp-table">
+    <thead>
+      <tr>
+        <th>Segment</th>
+        <th>Strategic Focus</th>
+        <th>Key Details</th>
+        <th>Key Stats</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Global Giants</td>
+        <td>Premium high-end implantology &amp; digital workflows</td>
+        <td><ul><li>Straumann, Nobel Biocare, Dentsply Sirona dominate the premium segment.</li><li>Advanced surface technologies (e.g., Roxolid®) and full digital workflows.</li></ul></td>
+        <td>Lead in Tier 1 metros; clinic pricing ₹35k–₹85k per implant</td>
+      </tr>
+      <tr>
+        <td>Organized Chains</td>
+        <td>Scale &amp; volume-led growth in Tier 2/3 cities</td>
+        <td><ul><li>Clove Dental (715+ centers), Sabka Dentist scaling to 100+ clinics.</li><li>Standardized protocols enabling consistent outcomes at scale.</li></ul></td>
+        <td>40–60% lower operational cost vs. standalone clinics</td>
+      </tr>
+      <tr>
+        <td>Indian Manufacturers</td>
+        <td>Cost-effective domestic alternatives for consumables &amp; prosthetics</td>
+        <td><ul><li>Kamal Medtech, Nextin, Pivot Implants gaining Tier 2/3 share.</li><li>"Make in India" solutions at 40–60% lower cost with clinical reliability.</li></ul></td>
+        <td>Rapidly gaining share; 70% supply gap in digital lab infrastructure</td>
+      </tr>
+      <tr>
+        <td>Opportunity Gap</td>
+        <td>Chair-side CAD/CAM &amp; AI-diagnostic software</td>
+        <td><ul><li>70% supply gap in digital lab infrastructure.</li><li>Shortage of 6,000+ formally trained dental technicians.</li><li>Clinics seeking to bypass unreliable third-party labs.</li></ul></td>
+        <td>Nearly wide-open market for chair-side milling &amp; AI diagnostics</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══ CLINICAL INFRASTRUCTURE ═════════════════════════════════ -->
+<section class="section" id="infrastructure">
+  <div class="section-label">Infrastructure</div>
+  <h2 class="section-title">Surgeon &amp; Infrastructure Status</h2>
+  <p style="font-size:14px;color:#555;margin-bottom:18px;max-width:780px;">Dental adoption in India is fundamentally surgeon-led; practitioners act as the primary gatekeepers for technology. Over 70% of dental professionals are actively investing in digital tools like intraoral scanners and AI-diagnostics.</p>
+  <div class="infra-grid">
+    <div class="infra-stat">
+      <div class="big-num">381,714</div>
+      <h4>Registered Dental Surgeons</h4>
+      <p>As of May 2026, with a dentist-to-population ratio of ~1:3,700 — significantly exceeding the WHO benchmark. Approximately 28,000 new dentists trained annually across 333 dental colleges.</p>
+    </div>
+    <div class="infra-stat">
+      <div class="big-num">715+</div>
+      <h4>Clove Dental Centers</h4>
+      <p>India is shifting from standalone clinics to large-scale Dental Centers of Excellence. Major groups like Max Healthcare and Apollo have established dedicated "Institute of Dental Sciences."</p>
+    </div>
+    <div class="infra-stat">
+      <div class="big-num">70%</div>
+      <h4>Dentists Adopting Digital Tools</h4>
+      <p>Surgeon preference for "predictable outcomes" and "reduced chair time" now dictates procurement over traditional brand loyalty — driven by intraoral scanners and AI-diagnostic tools.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══ PRICING ════════════════════════════════════════════════════ -->
+<section class="section">
+  <div class="section-label">Pricing Strategy</div>
+  <h2 class="section-title">Pricing Strategy &amp; "Value-Based" Care</h2>
+  <div class="pricing-grid">
+    <div class="pricing-card">
+      <span class="tag">Market Reality</span>
+      <h3>Tiered Pricing Model</h3>
+      <p>India is a price-sensitive market that values "Value-for-Money." For 2026, success is defined by tiered pricing: while a single implant in the US costs $3,000+, Indian patients expect premium global brands (Straumann/Nobel) for <strong>$420–$1,020 (₹35k–₹85k)</strong>. Manufacturers must justify higher price points through clinical longevity and warranty rather than brand name alone.</p>
+    </div>
+    <div class="pricing-card">
+      <span class="tag">Regulation</span>
+      <h3>NPPA Price Monitoring</h3>
+      <p>As of May 2026, dental implants are <strong>not under a fixed ceiling price</strong> by the NPPA, unlike coronary stents or knee implants. They are monitored as "Non-Scheduled Medical Devices," meaning manufacturers may set their own MRP but are legally restricted from increasing it by more than <strong>10% in any 12-month period</strong>.</p>
+    </div>
+  </div>
+  <div class="insight-box" style="margin-top:14px;">
+    <p><strong>Strategic Takeaway:</strong> Manufacturers entering the Indian dental market must architect a dual-track pricing strategy — a <em>Premium tier</em> targeting affluent urban patients and high-end private hospitals in Tier 1 cities, alongside a <em>Value-Plus tier</em> for the rapidly growing Tier 2/3 organized chain segment. An EMI/patient-finance model is no longer optional; it is a core go-to-market requirement for high-value devices like implants and aligner systems.</p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══ REVENUE TIMELINE ═══════════════════════════════════════════ -->
+<section class="section">
+  <div class="section-label">Revenue History</div>
+  <h2 class="section-title">15-Year Revenue Timeline (2011–2025)</h2>
+  <p style="font-size:14px;color:#555;max-width:820px;margin-bottom:8px;">India's dental equipment &amp; consumables market has grown from $0.48B in 2011 to $1.48B in 2025 — a 3× expansion driven by digitization, chain dentistry, and regulatory modernization. Total cumulative market value: <strong>$13.68B</strong>.</p>
+
+  <div class="timeline-layout">
+    <!-- Chart -->
+    <div class="chart-card">
+      <span class="revenue-highlight-tag">&#x1F4C8; CAGR ~8.7% (2011–2025)</span>
+      <h3>Revenue (US$ Billion) vs. Year</h3>
+      <canvas id="revenueChart" height="280"></canvas>
+    </div>
+
+    <!-- Table -->
+    <div class="chart-card" style="padding:0;overflow:hidden;">
+      <table class="revenue-table">
+        <thead>
+          <tr>
+            <th class="year-col">Year</th>
+            <th class="rev-col">Revenue (US$B)</th>
+            <th>Note / Major Event</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="year-col">2011</td><td class="rev-col">$0.48</td><td>Early Modernization: Shift from manual to semi-automated dental chairs begins in urban clinics.</td></tr>
+          <tr><td class="year-col">2012</td><td class="rev-col">$0.53</td><td>Digital X-Ray Adoption: RVG (RadioVisioGraphy) begins replacing traditional film in Tier 1 cities.</td></tr>
+          <tr><td class="year-col">2013</td><td class="rev-col">$0.59</td><td>Specialization Surge: Growth in MDS seats leads to a rise in dedicated Endodontic and Orthodontic clinics.</td></tr>
+          <tr><td class="year-col">2014</td><td class="rev-col">$0.66</td><td>MNC Entry: Global giants (Dentsply, Straumann) intensify direct operations in India's major metros.</td></tr>
+          <tr><td class="year-col">2015</td><td class="rev-col">$0.73</td><td>Dental Tourism 1.0: India emerges as a global destination for low-cost implants and full-mouth rehab.</td></tr>
+          <tr><td class="year-col">2016</td><td class="rev-col">$0.81</td><td>Demonetization Impact: Temporary slowdown in out-of-pocket elective aesthetic procedures.</td></tr>
+          <tr><td class="year-col">2017</td><td class="rev-col">$0.89</td><td>GST Implementation: Shift toward organized distribution; unbranded "grey market" imports face first hurdle.</td></tr>
+          <tr><td class="year-col">2018</td><td class="rev-col">$0.94</td><td>Corporate Dentistry: Chains like Clove Dental and Sabka Dentist reach 100+ clinic milestones.</td></tr>
+          <tr><td class="year-col">2019</td><td class="rev-col">$1.02</td><td>Pre-Pandemic Peak: All-time high in medical value travel and premium implant adoption.</td></tr>
+          <tr><td class="year-col">2020</td><td class="rev-col">$0.84</td><td>COVID-19 Impact: ~18% decline; dental practices were first to close due to aerosol risk concerns.</td></tr>
+          <tr><td class="year-col">2021</td><td class="rev-col">$0.96</td><td>The Safety Pivot: Huge investment in N95/PPE and extra-oral suction units (the "Aerosol" boom).</td></tr>
+          <tr><td class="year-col">2022</td><td class="rev-col">$1.10</td><td>Clear Aligner Revolution: D2C aligner brands (e.g., Toothsi) scale rapidly with massive VC funding.</td></tr>
+          <tr><td class="year-col">2023</td><td class="rev-col">$1.22</td><td>NDC Reform: National Dental Commission Act passes, replacing the 75-year-old DCI framework.</td></tr>
+          <tr><td class="year-col">2024</td><td class="rev-col">$1.35</td><td>CDSCO Licensing: Mandatory device registration for Class A &amp; B goes live, formalizing the market.</td></tr>
+          <tr><td class="year-col">2025</td><td class="rev-col">$1.48</td><td>Digital Standard: Intraoral scanners and AI-diagnostics become common in 70% of urban clinics.</td></tr>
+          <tr class="total-row"><td class="year-col">Total</td><td class="rev-col">$13.68</td><td>(Cumulative 15-Year Market Value — Equipment &amp; Consumables Only)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══════════════════════════════════════════════════════ -->
+<footer class="footer">
+  <p>Prepared by <strong>Morulaa</strong> · India Dental Market Report 2026 · All data sourced from CDSCO, MCI, NPPA, and industry analysis. For regulatory and market entry consultation, contact Morulaa.</p>
+</footer>
+
+</body>
+
+<!-- Revenue Chart Init -->
+<script>
+(function() {
+  var ctx = document.getElementById('revenueChart');
+  if (!ctx) return;
+  var years = ['2011','2012','2013','2014','2015','2016','2017','2018','2019','2020','2021','2022','2023','2024','2025'];
+  var data  = [0.48, 0.53, 0.59, 0.66, 0.73, 0.81, 0.89, 0.94, 1.02, 0.84, 0.96, 1.10, 1.22, 1.35, 1.48];
+  var gradient = ctx.getContext('2d').createLinearGradient(0, 0, 0, 280);
+  gradient.addColorStop(0,   'rgba(192,57,43,0.22)');
+  gradient.addColorStop(1,   'rgba(192,57,43,0.01)');
+  new Chart(ctx, {
+    type: 'line',
+    data: {
+      labels: years,
+      datasets: [{
+        label: 'Revenue (US$ Billion)',
+        data: data,
+        borderColor: '#C0392B',
+        backgroundColor: gradient,
+        borderWidth: 2.5,
+        pointBackgroundColor: '#C0392B',
+        pointBorderColor: '#fff',
+        pointBorderWidth: 2,
+        pointRadius: 5,
+        pointHoverRadius: 7,
+        tension: 0.4,
+        fill: true
+      }]
+    },
+    options: {
+      responsive: true,
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          backgroundColor: '#1a1a2e',
+          titleColor: '#fff',
+          bodyColor: '#ccc',
+          padding: 12,
+          callbacks: {
+            label: function(ctx) { return ' $' + ctx.parsed.y.toFixed(2) + 'B'; }
+          }
+        }
+      },
+      scales: {
+        x: {
+          grid: { display: false },
+          ticks: { font: { size: 11, weight: '700' }, color: '#888' }
+        },
+        y: {
+          min: 0,
+          max: 1.6,
+          grid: { color: '#f0f0f0' },
+          ticks: {
+            font: { size: 11 }, color: '#888',
+            callback: function(v) { return '$' + v.toFixed(2) + 'B'; }
+          }
+        }
+      }
+    }
+  });
+})();
+</script>
+
+
+<script>
+(function() {
+  var cx = 210, cy = 210, r = 180, iconR = 118, iconHalf = 22;
+
+  function pt(angleDeg, radius) {
+    var rad = (angleDeg - 90) * Math.PI / 180;
+    return { x: cx + radius * Math.cos(rad), y: cy + radius * Math.sin(rad) };
+  }
+
+  function slicePath(startDeg, endDeg) {
+    var s = pt(startDeg, r), e = pt(endDeg, r);
+    var large = (endDeg - startDeg) > 180 ? 1 : 0;
+    return 'M ' + cx + ',' + cy +
+           ' L ' + s.x.toFixed(2) + ',' + s.y.toFixed(2) +
+           ' A ' + r + ',' + r + ' 0 ' + large + ' 1 ' +
+           e.x.toFixed(2) + ',' + e.y.toFixed(2) + ' Z';
+  }
+
+  // Half state: 4 slices of 45deg on right side
+  var halfAngles  = [[0,45],[45,90],[90,135],[135,180]];
+  // Full state: 4 slices of 90deg
+  var fullAngles  = [[0,90],[90,180],[180,270],[270,359.99]];
+  // Icon midpoint angles for each state
+  var halfIconMid = [22.5, 67.5, 112.5, 157.5];
+  var fullIconMid = [45,   135,  225,   315  ];
+
+  var segs = ['dseg1','dseg2','dseg3','dseg4'].map(function(id){ return document.getElementById(id); });
+  var icons= ['dicon1','dicon2','dicon3','dicon4'].map(function(id){ return document.getElementById(id); });
+
+  var progress = 0, animId = null;
+
+  function lerp(a, b, t) { return a + (b - a) * t; }
+  function easeInOut(t) { return t < 0.5 ? 2*t*t : -1+(4-2*t)*t; }
+
+  function render(t) {
+    for (var i = 0; i < 4; i++) {
+      // Animate segments
+      var sa = lerp(halfAngles[i][0], fullAngles[i][0], t);
+      var ea = lerp(halfAngles[i][1], fullAngles[i][1], t);
+      if (segs[i]) segs[i].setAttribute('d', slicePath(sa, ea));
+      // Animate icon positions
+      var mid = lerp(halfIconMid[i], fullIconMid[i], t);
+      var pos = pt(mid, iconR);
+      if (icons[i]) {
+        icons[i].setAttribute('transform',
+          'translate(' + (pos.x - iconHalf).toFixed(1) + ',' + (pos.y - iconHalf).toFixed(1) + ')');
+      }
+    }
+  }
+
+  function animate(toFull) {
+    if (animId) cancelAnimationFrame(animId);
+    var startTime = null, startProg = progress;
+    var targetProg = toFull ? 1 : 0;
+    var duration = 650;
+    function step(now) {
+      if (!startTime) startTime = now;
+      var raw = Math.min((now - startTime) / duration, 1);
+      progress = startProg + (targetProg - startProg) * easeInOut(raw);
+      render(progress);
+      if (raw < 1) { animId = requestAnimationFrame(step); }
+      else { progress = targetProg; animId = null; }
+    }
+    animId = requestAnimationFrame(step);
+  }
+
+  // Init to half-circle
+  render(0);
+
+  // Chart-level hover: expand/collapse
+  var chart = document.getElementById('donutChart');
+  if (chart) {
+    chart.addEventListener('mouseenter', function() { animate(true); });
+    chart.addEventListener('mouseleave', function() { animate(false); });
+  }
+
+  // Per-segment hover: highlight matching card
+  var cards = ['dcard1','dcard2','dcard3','dcard4'].map(function(id){ return document.getElementById(id); });
+  for (var j = 0; j < 4; j++) {
+    (function(idx) {
+      var seg = segs[idx];
+      var card = cards[idx];
+      if (!seg || !card) return;
+      seg.style.cursor = 'pointer';
+      seg.addEventListener('mouseenter', function() {
+        // dim all, highlight this one
+        cards.forEach(function(c){ if(c) c.classList.remove('card-highlighted'); });
+        card.classList.add('card-highlighted');
+      });
+      seg.addEventListener('mouseleave', function() {
+        card.classList.remove('card-highlighted');
+      });
+    })(j);
+  }
+})();
+</script>
+
+</html>
